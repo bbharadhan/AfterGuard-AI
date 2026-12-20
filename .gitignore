@@ -1,0 +1,30 @@
+# JavaScript dependencies and build output
+node_modules/
+frontend/dist/
+
+# Python environments, caches, and test output
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Local logs and temporary uploads
+*.log
+.tmp/
+uploads/
+.local/

@@ -1,0 +1,1 @@
+"""AfterGuard AI backend application."""
